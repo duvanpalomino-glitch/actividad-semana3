@@ -1,0 +1,7 @@
+como dije anteriormente en los conceptos, que para una mayor seguridad del
+proyecto es importante que tenga un seguimiento de todos los cambios que se
+hallan echo ya que si hay algun error en un codigo se puede ver hasta donde
+estuvo bien la aplicacion para haci mismo saber que cambio fue y haci revertir
+para que funcione, tambien es importante ya que se ve quien hizo ese cambio
+y porque a traves de commit, tambien es bueno ya que permite que varios
+desarroladores trabajen a la misma vez en el mismo proyecto.

@@ -1,0 +1,14 @@
+Repositorio:
+Es un espacio donde se guardan todos los archivos, codigos o documentos,y 
+haci poder tener una copia de el sin modificar el original tambien en el 
+repositorio vemos todos los cambios que se hallan echo.
+
+Commit:
+sirve para guardar cambios en el repositorio, tambien sirve como registro de
+ya que registra dolos cambios que se hayan echo y si hubo un error podemos
+volver hasta donde ocurrio ese error.
+
+Push:
+el push se usa despus de guardar los cambios echos en computadora para luego
+subirlo al repositorio en la nube de github o bien sea otra nube, es lo ultimo
+que se hace para que las personas puedan ver los cambios.
